@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Měnič barev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Dynamický měnič barvy textu</h1>
+    </header>
+
+    <main>
+        <p id="hlavni-text">
+            Tento text změní svou barvu podle tvého výběru.
+        </p>
+
+        <section class="tlacitka">
+            <h2>Vyber barvu tlačítkem:</h2>
+            <button class="color-change-button" data-color="red">Červená</button>
+            <button class="color-change-button" data-color="blue">Modrá</button>
+            <button class="color-change-button" data-color="green">Zelená</button>
+            <button class="color-change-button" data-color="purple">Fialová</button>
+        </section>
+
+        <hr>
+
+        <section class="vyber">
+            <h2>Vyber barvu z menu:</h2>
+            <select id="color-change-select">
+                <option value="black">Černá</option>
+                <option value="orange">Oranžová</option>
+                <option value="teal">Tyrkysová</option>
+                <option value="magenta">Purpurová</option>
+            </select>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Jednoduchá ukázka funkcionality</p>
+    </footer>
+
+    <script src="java.js"></script>
+</body>
+</html>
